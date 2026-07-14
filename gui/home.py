@@ -8,7 +8,7 @@ from gui.history import HistoryScreen
 class HomeScreen:
     def __init__(self, root):
         self.root = root
-        self.root.title("Contact Scraper Pro")
+        self.root.title("Contact Scraper Pro - Home")
         self.root.geometry("700x500")
         self.root.resizable(False, False)
         self.root.configure(bg='#f0f0f0')
