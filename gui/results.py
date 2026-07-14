@@ -9,7 +9,7 @@ class ResultsScreen:
         self.contacts = contacts
         self.source_url = source_url
         self.window = tk.Toplevel(root)
-        self.window.title("Scraped Results")
+        self.window.title("Scraped Results - Display")
         self.window.geometry("900x600")
         self.window.configure(bg='#f0f0f0')
         tk.Label(

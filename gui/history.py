@@ -6,7 +6,7 @@ class HistoryScreen:
     def __init__(self, root):
         self.root = root
         self.window = tk.Toplevel(root)
-        self.window.title("Contact History")
+        self.window.title("Contact History - Saved Contacts")
         self.window.geometry("1000x600")
         self.window.configure(bg='#f0f0f0')
         tk.Label(
